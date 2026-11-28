@@ -1,0 +1,11 @@
+# ID,NAME,UNITWEIGHT(kg),REORDERLEVEL
+P01,Book,2,5
+P02,Cable,1,10
+P03,Mug Set,3,4
+P04,Desk Lamp,4,3
+P05,Keyboard,1.5,5
+P06,Monitor,8,2
+P07,Office Chair,12,2
+P08,Printer,15,1
+P09,Notebook,0.5,20
+P10,Headphones,1,5

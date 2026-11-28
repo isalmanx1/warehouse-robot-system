@@ -1,0 +1,16 @@
+# ID,TYPE,NAME
+L01,PACKING,Packing Station A
+L02,RACK,Aisle 1 North
+L03,RACK,Aisle 1 South
+L04,RACK,Aisle 2 North
+L05,RACK,Aisle 2 South
+L06,RACK,Aisle 3 North
+L07,RACK,Aisle 3 South
+L08,RACK,Aisle 4 North
+L09,RACK,Aisle 4 South
+L10,PACKING,Packing Station B
+L11,CHARGING,Charging Bay 1
+L12,CHARGING,Charging Bay 2
+L13,RACK,Aisle 5 North
+L14,RACK,Aisle 5 South
+L15,RACK,Aisle 6
